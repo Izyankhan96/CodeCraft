@@ -2,7 +2,7 @@
 
 A place where I practice Python by building small terminal projects.
 
-## Current project: Password Generator v2
+## Current project: Password Generator #2
 
 A rebuild of my first password generator. The file is `PasswordGenerator#2.py` (it is empty for now while I plan it).
 
