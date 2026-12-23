@@ -4,14 +4,14 @@ CodeCraft is my collection of small Python programs that run in the terminal. I 
 
 ## Current project: Password Generator #2
 
-A rebuild of my first password generator. The file is [PasswordGenerator#2.py](PasswordGenerator%232.py). It's empty for now while I plan it.
+A rebuild of my first password generator. The file is [PasswordGenerator#2.py](PasswordGenerator%232.py).
 
-Planned features:
+Features:
 
 - Easy, Medium, Hard and Custom levels
-- Passwords made with the `secrets` module, with at least one of each chosen character type
+- Passwords made with `random.SystemRandom()`, which uses the operating system's secure randomness, with at least one of each chosen character type
 - A "generate another?" option
-- A strength checker that rates a password as Weak, Okay or Strong
+- A strength checker that rates each password as Weak, Okay or Strong
 
 ### How to run
 
